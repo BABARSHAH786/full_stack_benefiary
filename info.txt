@@ -1,0 +1,24 @@
+admin@admin.com
+
+
+Features of This Dashboard:
+Receptionist can register a new beneficiary
+
+Auto token generation using _id
+
+Table showing today’s registered beneficiaries
+
+
+
+
+
+
+
+
+
+
+ { name: "Dashboard", path: "/dashboard", icon: HomeIcon },
+    { name: "Beneficiaries", path: "/beneficiaries", icon: ClipboardListIcon },
+    { name: "Staff", path: "/staff", icon: UsersIcon },
+    { name: "Receptionist", path: "/receptionist", icon: UsersIcon },
+    { name: "Staff Dashboard", path: "/staff/dashboard", icon: UsersIcon },
